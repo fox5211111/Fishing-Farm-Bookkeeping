@@ -1,0 +1,5 @@
+{
+  "name": "Fishing Farm Bookkeeping",
+  "description": "A mobile-first bookkeeping application for fishing farms to track income, expenses, and fish stock locally.",
+  "requestFramePermissions": []
+}
